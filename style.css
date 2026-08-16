@@ -1,6 +1,4 @@
-/* ==================================================
-   GLOBAL
-================================================== */
+
 
 * {
     margin: 0;
@@ -17,9 +15,6 @@ body {
 }
 
 
-/* ==================================================
-   NAVBAR
-================================================== */
 
 header {
     position: fixed;
@@ -49,8 +44,6 @@ header {
 }
 
 
-/* Logo */
-
 .logo {
     font-size: 28px;
     font-weight: bold;
@@ -62,7 +55,6 @@ header {
 }
 
 
-/* Navigation */
 
 .nav-links {
     display: flex;
@@ -87,7 +79,6 @@ header {
 }
 
 
-/* Mobile Menu */
 
 .menu-icon {
     display: none;
@@ -99,10 +90,6 @@ header {
     color: #38bdf8;
 }
 
-
-/* ==================================================
-   HERO
-================================================== */
 
 .hero {
     min-height: 100vh;
@@ -171,7 +158,6 @@ header {
 }
 
 
-/* Buttons */
 
 .buttons {
     margin-top: 30px;
@@ -231,8 +217,6 @@ header {
 }
 
 
-/* Social Icons */
-
 .social-icons {
     display: flex;
 
@@ -258,9 +242,6 @@ header {
 }
 
 
-/* ==================================================
-   PROFILE
-================================================== */
 
 .hero-image {
     display: flex;
@@ -307,12 +288,6 @@ header {
 
 
 
-
-
-/* ==================================================
-   COMMON SECTIONS
-================================================== */
-
 .section {
     max-width: 1200px;
 
@@ -350,9 +325,6 @@ header {
 }
 
 
-/* ==================================================
-   ABOUT
-================================================== */
 
 .about-container {
     display: grid;
@@ -425,9 +397,6 @@ header {
 }
 
 
-/* ==================================================
-   SKILLS
-================================================== */
 
 .skills-section {
     max-width: 1300px;
@@ -487,11 +456,6 @@ header {
 
     font-size: 14px;
 }
-
-
-/* ==================================================
-   PROJECTS
-================================================== */
 
 .projects-container {
     display: grid;
@@ -568,7 +532,6 @@ header {
 }
 
 
-/* Technologies */
 
 .tech {
     display: flex;
@@ -593,9 +556,6 @@ header {
     font-size: 12px;
 }
 
-
-/* Project Link */
-
 .project-link {
     color: #38bdf8;
 
@@ -615,10 +575,6 @@ header {
     letter-spacing: 0.3px;
 }
 
-
-/* ==================================================
-   EDUCATION
-================================================== */
 
 .education-card {
     max-width: 800px;
@@ -688,11 +644,6 @@ header {
     font-weight: bold;
 }
 
-
-/* ==================================================
-   DHEE CODING LAB LOGO
-================================================== */
-
 .company-logo-container {
     width: 75px;
 
@@ -727,9 +678,6 @@ header {
 }
 
 
-/* ==================================================
-   CONTACT
-================================================== */
 
 .contact-container {
     display: grid;
@@ -782,7 +730,7 @@ header {
 }
 
 
-/* Contact Form */
+
 
 .contact-form {
     display: flex;
@@ -830,11 +778,6 @@ header {
     align-self: flex-start;
 }
 
-
-/* ==================================================
-   FOOTER
-================================================== */
-
 footer {
     border-top: 1px solid #1e293b;
 
@@ -866,11 +809,6 @@ footer a:hover {
     color: #38bdf8;
 }
 
-
-/* ==================================================
-   RESPONSIVE - TABLET
-================================================== */
-
 @media (max-width: 1000px) {
 
     .hero {
@@ -894,10 +832,6 @@ footer a:hover {
     }
 }
 
-
-/* ==================================================
-   RESPONSIVE - MOBILE NAVBAR
-================================================== */
 
 @media (max-width: 900px) {
 
@@ -969,9 +903,6 @@ footer a:hover {
 }
 
 
-/* ==================================================
-   RESPONSIVE - SMALL MOBILE
-================================================== */
 
 @media (max-width: 550px) {
 
@@ -1061,14 +992,7 @@ footer a:hover {
         font-size: 18px;
     }
 
-/* 
-    .company-logo-container {
-        width: 60px;
 
-        min-width: 60px;
-
-        height: 60px;
-    } */
     .company-logo {
     width: 80px;
     height: 80px;
